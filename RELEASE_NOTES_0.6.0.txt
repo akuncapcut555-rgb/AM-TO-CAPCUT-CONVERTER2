@@ -1,0 +1,12 @@
+AM TO CAPCUT CONVERTER 0.6.0
+
+Perubahan:
+- Naikkan versi aplikasi ke 0.6.0 (versionCode 6).
+- Tambahkan GitHub Actions workflow untuk build APK debug otomatis dengan JDK 17, Gradle 8.9, dan Android SDK 35.
+- Tambahkan instruksi untuk mengambil APK hasil build dari GitHub Actions artifact.
+
+Batasan:
+- Ini masih prototipe analisis/ekspor paket perantara.
+- Belum menghasilkan project native CapCut.
+- Build workflow belum dijalankan pada repository pengguna.
+- Belum ada pengujian perangkat nyata atau pengujian impor ke CapCut.

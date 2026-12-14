@@ -1,0 +1,9 @@
+AM TO CAPCUT CONVERTER v0.7.0
+
+- Version code/name updated to 7 / 0.7.0.
+- Corrected in-app version label (previously stale at 0.4.0).
+- Updated GitHub Actions workflow to run Android lint and assembleDebug.
+- Added separate APK and lint-report artifacts.
+- Rewrote build and testing instructions with explicit limitations.
+
+Important: this is still an Android source project. It does not yet export a native editable CapCut project. APK build and device testing must be completed through Android Studio or GitHub Actions.
